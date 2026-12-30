@@ -1,0 +1,119 @@
+:root {
+  color-scheme: light;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #f6f7f9;
+  color: #1c2430;
+}
+
+.dashboard {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.dashboard-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.dashboard-header h1 {
+  font-size: 1.5rem;
+  margin: 0;
+}
+
+.badges {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.badge {
+  border-radius: 999px;
+  padding: 0.25rem 0.75rem;
+  font-size: 0.8rem;
+  border: 1px solid transparent;
+}
+
+.badge-up {
+  background: #e6f6ec;
+  color: #1d6b3f;
+  border-color: #b7e4c7;
+}
+
+.badge-pending {
+  background: #fdf3e0;
+  color: #8a5a00;
+  border-color: #f0d9a8;
+}
+
+.badge-down {
+  background: #fbeaea;
+  color: #8f2f2f;
+  border-color: #f0c4c4;
+}
+
+.panel {
+  background: #ffffff;
+  border: 1px solid #e3e6ea;
+  border-radius: 10px;
+  padding: 1rem 1.25rem;
+  margin-top: 1.5rem;
+}
+
+.panel h2 {
+  font-size: 1rem;
+  margin: 0 0 0.75rem;
+}
+
+.device-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.device-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.6rem 0;
+  border-bottom: 1px solid #eef0f3;
+}
+
+.device-row:last-child {
+  border-bottom: none;
+}
+
+.device-name {
+  font-weight: 600;
+}
+
+.device-meta {
+  color: #5b6672;
+  font-size: 0.85rem;
+}
+
+.hint {
+  color: #5b6672;
+  font-size: 0.85rem;
+}
+
+.error {
+  color: #8f2f2f;
+  background: #fbeaea;
+  border: 1px solid #f0c4c4;
+  border-radius: 8px;
+  padding: 0.5rem 0.75rem;
+  font-size: 0.85rem;
+}
+
+.dashboard-footer {
+  margin-top: 1.5rem;
+  color: #7a838e;
+  font-size: 0.8rem;
+}

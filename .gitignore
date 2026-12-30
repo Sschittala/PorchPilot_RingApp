@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Environment files and credentials — never commit these
+.env
+.env.*
+!*.env.example
+!.env.example
+server/.env
+
+# Logs
+*.log
+logs/
+
+# OS / editor noise
+.DS_Store
+*.swp
+.idea/
+.vscode/

@@ -1,0 +1,13 @@
+{
+  "name": "porchpilot-server",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "dev": "node --watch index.js",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1"
+  }
+}
